@@ -22,15 +22,18 @@ public class SistemaAleatorio{
     }
     
     public boolean ticketValido(){
-        a = generarNumero()
-        b = generarNumero()
+        a = generarNumero();
+        b = generarNumero();
+
+        int menor;
+        int mayor;
 
         if (a < b){
             menor = a;
             mayor = b;
         }else{
             menor = b;
-            mayor a;
+            mayor = a;
         }
         if (ticket >= menor && ticket <= mayor){
             return true;
@@ -39,6 +42,9 @@ public class SistemaAleatorio{
     }
 
     public EnumLocalidad asignarLocalidad(){
+
+        Random random = new Random();
+        int numero = random.nextInt(3) + 1;
 
         switch(numero) {
 
