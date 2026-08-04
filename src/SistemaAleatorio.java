@@ -12,7 +12,7 @@ public class SistemaAleatorio{
 
     public int generarNumero(){
         Random random = new Random();
-        return random.nextINT(15000) + 1;
+        return random.nextInt(15000) + 1;
     }
 
     public int generarTicket(){
@@ -22,8 +22,8 @@ public class SistemaAleatorio{
     }
     
     public boolean ticketValido(){
-        int a;
-        int b;
+        a = generarNumero()
+        b = generarNumero()
 
         if (a < b){
             menor = a;
@@ -40,9 +40,21 @@ public class SistemaAleatorio{
 
     public EnumLocalidad asignarLocalidad(){
 
+        switch(numero) {
+
+    case 1:
+        return EnumLocalidad.LOCALIDAD1;
+
+    case 2:
+        return EnumLocalidad.LOCALIDAD5;
+
+    case 3:
+        return EnumLocalidad.LOCALIDAD10;
+
+    default:
+        return EnumLocalidad.LOCALIDAD1;
     }
 
-    
-    
-    
     }
+    
+}
