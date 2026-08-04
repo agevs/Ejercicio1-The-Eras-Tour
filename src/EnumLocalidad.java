@@ -1,5 +1,5 @@
 public enum EnumLocalidad {
-    Localidad1,
-    Localidad5,
-    Localidad10
+    LOCALIDAD1,
+    LOCALIDAD5,
+    LOCALIDAD10
 }
