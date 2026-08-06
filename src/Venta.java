@@ -8,7 +8,7 @@ public class Venta {
 
     }
 
-    public boolean ValidarEspacio(){
+    public boolean validarEspacio(){
         if (localidad.getVendidos() >= localidad.getCapacidad()){
         return false;
     }
@@ -18,7 +18,7 @@ public class Venta {
     public int calcularBoletosAVender() {
        int boletosSolicitados = comprador.getCantidadBoletos();
        int boletosDisponible = localidad.getCapacidad() - localidad.getVendidos();
-       if (boletosDisponible > boletosSolicitados){
+       if (boletosSolicitados > boletosDisponible){
         return boletosDisponible;
        }
        return boletosSolicitados;
@@ -26,18 +26,18 @@ public class Venta {
     }
 
     public boolean validarPresupuesto(){
-        double presupuesto = comprador.getPresupuesto();
-        double precio = localidad.getPrecio();
 
-        if (presupuesto >= precio){
-            return true;
+        double total = calcularBoletosAVender() * localidad.getPrecio();
 
+        if (comprador.getPresupuesto() >= total) {
+        return true;
         }
+
         return false;
     }
 
     public void realizarVenta(){
-        if (ValidarEspacio()){
+        if (validarEspacio()){
             if (validarPresupuesto()){
                 int cantidad = calcularBoletosAVender();
                 localidad.venderBoletos(cantidad);

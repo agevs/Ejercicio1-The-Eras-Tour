@@ -23,7 +23,7 @@ public class Localidad {
     return capacidad;
     }
 
-    public int getVendidado(){
+    public int getVendidos(){
     return vendidos;
     }
 

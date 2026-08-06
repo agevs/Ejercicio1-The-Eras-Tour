@@ -3,7 +3,7 @@ public class DatosPersonales{
     private String email;
     private int cantidadBoletos;
     private double presupuesto;
-
+    
     public DatosPersonales(String nombre, String email, int cantidadBoletos, double presupuesto){
     this.nombre = nombre;
     this.email = email;
